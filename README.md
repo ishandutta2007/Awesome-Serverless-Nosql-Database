@@ -56,7 +56,7 @@ The **Serverless Database market** is estimated at **$12–15B globally (2024)**
 
 ## Open-Source GitHub Projects
 
-| Project | Stars | Description | License |
+| Project | GitHub_Stars | Description | License |
 |---------|-------|-------------|---------|
 | **[TiDB](https://github.com/pingcap/tidb)** | [![GitHub Repo stars](https://img.shields.io/github/stars/pingcap/tidb?style=social)](https://github.com/pingcap/tidb/stargazers) | Open-source distributed SQL (Apache-2.0) with MySQL compatibility, horizontal scaling, and HTAP. **TiDB Cloud Serverless** is the managed serverless offering; self-hosting provides the database but not the serverless orchestration. | Apache-2.0 |
 | **[CockroachDB](https://github.com/cockroachdb/cockroach)** | [![GitHub Repo stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social)](https://github.com/cockroachdb/cockroach/stargazers) | Distributed SQL (BSL 1.1, some Apache-2.0) with Postgres wire compatibility, auto-sharding, multi-region replication. **CockroachDB Serverless** is the managed multi-tenant tier; open-source core lacks scale-to-zero and consumption billing. | BSL-1.1 |

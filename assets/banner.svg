@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="50%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0">
+        <animate attributeName="offset" values="-1;1" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="1">
+        <animate attributeName="offset" values="-0.5;1.5" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0">
+        <animate attributeName="offset" values="0;2" dur="3s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    
+    <!-- Pulse animation for particles -->
+    <radialGradient id="particleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    
+    <!-- Mask for text to keep it clean -->
+    <mask id="textMask">
+      <rect x="0" y="0" width="1200" height="300" fill="white"/>
+    </mask>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="url(#accentGradient)" stroke-width="0.5" opacity="0.1">
+        <animate attributeName="stroke-dashoffset" values="0;40" dur="10s" repeatCount="indefinite"/>
+      </path>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle animated grid background -->
+  <rect width="1200" height="300" fill="url(#gridPattern)" opacity="0.3"/>
+  
+  <!-- Floating particles (animated) -->
+  <g id="particles">
+    <!-- Particle 1 -->
+    <circle cx="100" cy="80" r="3" fill="url(#particleGlow)" opacity="0.6">
+      <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Particle 2 -->
+    <circle cx="250" cy="150" r="2" fill="url(#particleGlow)" opacity="0.5">
+      <animate attributeName="cy" values="150;130;150" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1s"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="5s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <!-- Particle 3 -->
+    <circle cx="400" cy="60" r="4" fill="url(#particleGlow)" opacity="0.4">
+      <animate attributeName="cy" values="60;40;60" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.5s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <!-- Particle 4 -->
+    <circle cx="550" cy="200" r="2.5" fill="url(#particleGlow)" opacity="0.5">
+      <animate attributeName="cy" values="200;180;200" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.5s"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="4.5s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <!-- Particle 5 -->
+    <circle cx="700" cy="90" r="3" fill="url(#particleGlow)" opacity="0.6">
+      <animate attributeName="cy" values="90;70;90" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.8s"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.8s" repeatCount="indefinite" begin="0.8s"/>
+    </circle>
+    <!-- Particle 6 -->
+    <circle cx="850" cy="160" r="2" fill="url(#particleGlow)" opacity="0.4">
+      <animate attributeName="cy" values="160;140;160" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="2s"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4.2s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    <!-- Particle 7 -->
+    <circle cx="980" cy="50" r="3.5" fill="url(#particleGlow)" opacity="0.5">
+      <animate attributeName="cy" values="50;30;50" dur="3.3s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="1.2s"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3.3s" repeatCount="indefinite" begin="1.2s"/>
+    </circle>
+    <!-- Particle 8 -->
+    <circle cx="1100" cy="220" r="2" fill="url(#particleGlow)" opacity="0.4">
+      <animate attributeName="cy" values="220;200;220" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1" begin="0.3s"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4.8s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+  </g>
+  
+  <!-- Flowing lines (animated) -->
+  <g id="flowLines" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M 50,180 Q 300,120 600,180 Q 900,240 1150,180" stroke="url(#flowGradient)" opacity="0.4">
+      <animate attributeName="stroke-dashoffset" values="0;1000" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="200,300;300,200;200,300" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 50,220 Q 300,280 600,220 Q 900,160 1150,220" stroke="url(#flowGradient)" opacity="0.3">
+      <animate attributeName="stroke-dashoffset" values="1000;0" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="150,400;400,150;150,400" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Decorative geometric shapes (subtle, animated) -->
+  <g id="geometricShapes" fill="none" stroke="url(#accentGradient)" stroke-width="1" opacity="0.15">
+    <!-- Rotating hexagon -->
+    <polygon points="600,100 620,110 620,130 600,140 580,130 580,110">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 120" to="360 600 120" dur="20s" repeatCount="indefinite"/>
+    </polygon>
+    <!-- Pulsing circles -->
+    <circle cx="200" cy="120" r="30">
+      <animate attributeName="r" values="30;40;30" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="180" r="25">
+      <animate attributeName="r" values="25;35;25" dur="5s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.1;0.15;0.1" dur="5s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+  </g>
+  
+  <!-- Main Title - ALWAYS IN FOREGROUND -->
+  <g id="titleGroup" mask="url(#textMask)">
+    <text x="600" y="135" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="48" font-weight="800" fill="url(#textGradient)" letter-spacing="2">
+      Awesome Serverless NoSQL Database
+    </text>
+    
+    <!-- Subtle glow behind text (but text stays crisp) -->
+    <text x="600" y="135" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="48" font-weight="800" fill="url(#textGradient)" letter-spacing="2" opacity="0.2" filter="url(#glow)">
+      Awesome Serverless NoSQL Database
+    </text>
+  </g>
+  
+  <!-- Subtitle - ALWAYS IN FOREGROUND -->
+  <g id="subtitleGroup" mask="url(#textMask)">
+    <text x="600" y="185" text-anchor="middle" font-family="'Inter', 'system-ui', sans-serif" font-size="18" font-weight="400" fill="#a0aec0" letter-spacing="1">
+      Curated SaaS &amp; Open-Source • Scale-to-Zero • Consumption Billing • Managed Engines
+    </text>
+  </g>
+  
+  <!-- Decorative accent line under title -->
+  <g id="accentLine">
+    <line x1="400" y1="150" x2="800" y2="150" stroke="url(#accentGradient)" stroke-width="3" stroke-linecap="round" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" values="400;0;400" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="0,400;400,0;0,400" dur="4s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Small animated indicator dots -->
+  <g id="indicatorDots">
+    <circle cx="580" cy="210" r="4" fill="#00d4ff" opacity="0.8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="210" r="4" fill="#7c3aed" opacity="0.8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="620" cy="210" r="4" fill="#f472b6" opacity="0.8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+  </g>
+  
+  <!-- Filter definitions for text glow (applied subtly) -->
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</svg>
